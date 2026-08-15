@@ -1,0 +1,1692 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Madam Ji ❤️</title>
+
+<style>
+
+/* =========================
+   BASIC
+========================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    font-family:
+        "Segoe UI",
+        "Noto Sans Bengali",
+        sans-serif;
+
+    color: white;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #76145d 0%,
+            #350c36 40%,
+            #10051b 100%
+        );
+
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   INTRO SCREEN
+========================= */
+
+#intro {
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 9999;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    padding: 25px;
+
+    background:
+        radial-gradient(
+            circle,
+            #57134c,
+            #16071f 70%
+        );
+
+    transition: 1.3s ease;
+}
+
+
+.intro-gift {
+
+    font-size: 80px;
+
+    animation:
+        giftFloat 1.5s infinite alternate,
+        giftGlow 2s infinite alternate;
+}
+
+
+@keyframes giftFloat {
+
+    from {
+        transform: translateY(0) rotate(-3deg);
+    }
+
+    to {
+        transform: translateY(-15px) rotate(3deg);
+    }
+}
+
+
+@keyframes giftGlow {
+
+    from {
+        filter:
+            drop-shadow(
+                0 0 5px #ff5fae
+            );
+    }
+
+    to {
+        filter:
+            drop-shadow(
+                0 0 30px #ff5fae
+            );
+    }
+}
+
+
+#intro h1 {
+
+    font-size: 30px;
+
+    margin: 20px 0 10px;
+
+    color: #ffd7ee;
+}
+
+
+#intro p {
+
+    color: #ffc0df;
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+    max-width: 330px;
+}
+
+
+.start-btn {
+
+    margin-top: 25px;
+
+    padding: 15px 28px;
+
+    border: none;
+
+    border-radius: 40px;
+
+    color: white;
+
+    font-size: 17px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff4f9a,
+            #ff1744
+        );
+
+    box-shadow:
+        0 10px 35px
+        rgba(255, 45, 140, .4);
+
+    transition: .3s;
+}
+
+
+.start-btn:hover {
+
+    transform: scale(1.08);
+}
+
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+
+    width: 100%;
+
+    max-width: 460px;
+
+    margin: auto;
+
+    padding:
+        50px 18px 100px;
+
+    text-align: center;
+}
+
+
+/* =========================
+   BADGE
+========================= */
+
+.badge {
+
+    display: inline-block;
+
+    padding: 8px 16px;
+
+    border-radius: 30px;
+
+    color: #ffd0e8;
+
+    font-size: 13px;
+
+    background:
+        rgba(255,255,255,.09);
+
+    border:
+        1px solid
+        rgba(255,255,255,.18);
+
+    backdrop-filter: blur(10px);
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.main-title {
+
+    font-size: 39px;
+
+    margin:
+        18px 0 5px;
+
+    line-height: 1.2;
+}
+
+
+.name {
+
+    color: #ff81c6;
+
+    text-shadow:
+        0 0 15px
+        rgba(255,80,180,.8);
+}
+
+
+/* =========================
+   PHOTO
+========================= */
+
+.photo-wrap {
+
+    width: 180px;
+
+    height: 180px;
+
+    margin:
+        28px auto;
+
+    padding: 6px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #ff65b2,
+            #ff1744,
+            #ffd6eb
+        );
+
+    animation:
+        photoGlow 2s infinite alternate;
+}
+
+
+.photo {
+
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border:
+        4px solid #19071e;
+}
+
+
+@keyframes photoGlow {
+
+    from {
+
+        box-shadow:
+            0 0 12px
+            rgba(255,80,170,.4);
+    }
+
+    to {
+
+        box-shadow:
+            0 0 45px
+            rgba(255,80,170,.9);
+    }
+}
+
+
+/* =========================
+   GLASS CARD
+========================= */
+
+.card {
+
+    margin-top: 25px;
+
+    padding: 24px 19px;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255,255,255,.075);
+
+    border:
+        1px solid
+        rgba(255,255,255,.15);
+
+    backdrop-filter: blur(14px);
+
+    box-shadow:
+        0 20px 60px
+        rgba(0,0,0,.25);
+}
+
+
+.card p {
+
+    line-height: 1.9;
+
+    color: #ffe7f5;
+
+    font-size: 16px;
+}
+
+
+.quote {
+
+    margin-top: 15px;
+
+    color: #ff9dd2;
+
+    font-size: 19px;
+
+    line-height: 1.8;
+
+    font-style: italic;
+}
+
+
+/* =========================
+   GIFT
+========================= */
+
+.gift-area {
+
+    margin:
+        35px 0 20px;
+}
+
+
+.gift {
+
+    display: inline-block;
+
+    font-size: 90px;
+
+    cursor: pointer;
+
+    animation:
+        giftBounce 1.5s infinite;
+
+    filter:
+        drop-shadow(
+            0 10px 20px
+            rgba(255,0,100,.4)
+        );
+
+    transition: .5s;
+}
+
+
+.gift:hover {
+
+    transform: scale(1.15);
+}
+
+
+@keyframes giftBounce {
+
+    0%,100% {
+
+        transform:
+            translateY(0)
+            rotate(0deg);
+    }
+
+    50% {
+
+        transform:
+            translateY(-12px)
+            rotate(4deg);
+    }
+}
+
+
+.tap-text {
+
+    margin-top: 8px;
+
+    color: #ffc9e4;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   LETTER
+========================= */
+
+.letter {
+
+    display: none;
+
+    text-align: left;
+
+    animation:
+        letterAppear .9s ease;
+}
+
+
+@keyframes letterAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(25px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+    }
+}
+
+
+.letter-title {
+
+    text-align: center;
+
+    font-size: 23px;
+
+    color: #ff91ca;
+
+    margin-bottom: 15px;
+}
+
+
+#typedText {
+
+    white-space: pre-line;
+
+    color: #ffe8f5;
+
+    line-height: 2;
+
+    font-size: 16px;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.love-btn {
+
+    display: block;
+
+    margin:
+        22px auto 0;
+
+    padding:
+        14px 24px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    background:
+        linear-gradient(
+            135deg,
+            #ff4081,
+            #d50057
+        );
+
+    box-shadow:
+        0 10px 30px
+        rgba(255,40,120,.35);
+
+    transition: .3s;
+}
+
+
+.love-btn:hover {
+
+    transform:
+        scale(1.06);
+}
+
+
+/* =========================
+   FINAL SECTION
+========================= */
+
+.final {
+
+    display: none;
+
+    animation:
+        finalAppear 1s ease;
+}
+
+
+@keyframes finalAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            scale(.9);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            scale(1);
+    }
+}
+
+
+.final h2 {
+
+    color: #ff8ecb;
+
+    font-size: 25px;
+}
+
+
+.final-poem {
+
+    color: #ffe5f3;
+
+    font-size: 18px;
+
+    line-height: 2.1;
+}
+
+
+.signature {
+
+    margin-top: 25px;
+
+    color: #ff91ca;
+
+    font-size: 18px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   FLOATING OBJECTS
+========================= */
+
+.float {
+
+    position: fixed;
+
+    bottom: -60px;
+
+    pointer-events: none;
+
+    z-index: 1;
+
+    animation:
+        floatUp linear forwards;
+}
+
+
+@keyframes floatUp {
+
+    0% {
+
+        transform:
+            translateY(0)
+            scale(.7)
+            rotate(0deg);
+
+        opacity: 0;
+    }
+
+    15% {
+
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+            translateY(-115vh)
+            scale(1.3)
+            rotate(25deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   FIREWORKS
+========================= */
+
+.firework {
+
+    position: fixed;
+
+    pointer-events: none;
+
+    z-index: 10000;
+
+    font-size: 25px;
+
+    animation:
+        explode 1.5s ease-out forwards;
+}
+
+
+@keyframes explode {
+
+    0% {
+
+        transform:
+            scale(.1)
+            rotate(0deg);
+
+        opacity: 1;
+    }
+
+    100% {
+
+        transform:
+            scale(4)
+            rotate(180deg);
+
+        opacity: 0;
+    }
+}
+
+
+/* =========================
+   MUSIC BUTTON
+========================= */
+
+.music-btn {
+
+    position: fixed;
+
+    right: 15px;
+
+    bottom: 15px;
+
+    z-index: 5000;
+
+    width: 50px;
+
+    height: 50px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    color: white;
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+    background:
+        rgba(255,70,150,.85);
+
+    box-shadow:
+        0 5px 20px
+        rgba(255,50,140,.4);
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:380px) {
+
+    .main-title {
+
+        font-size: 32px;
+    }
+
+    .photo-wrap {
+
+        width: 155px;
+
+        height: 155px;
+    }
+
+    .gift {
+
+        font-size: 75px;
+    }
+}
+
+
+/* ===== MADAM JI MEMORIES — ADDED ONLY ===== */
+.memories-page{min-height:100vh;padding:90px 16px 80px;text-align:center;background:radial-gradient(circle at top,#741456 0%,#2a0c2d 48%,#0d0613 100%);position:relative;overflow:hidden}
+.memories-page h1{font-size:38px;color:#ff9dce;text-shadow:0 0 22px rgba(255,90,170,.55);margin:10px 0}
+.memories-intro{max-width:560px;margin:0 auto;color:#ffe3f0;line-height:1.9}
+.memories-grid{max-width:950px;margin:55px auto;display:grid;grid-template-columns:repeat(2,1fr);gap:70px 35px}
+.memory-card{padding:22px 18px 28px;border:1px solid rgba(255,180,220,.18);border-radius:28px;background:rgba(255,255,255,.055);backdrop-filter:blur(12px);box-shadow:0 25px 60px rgba(0,0,0,.35)}
+.memory-card h2{color:#ff9acb;font-size:20px;margin:16px 0 7px}
+.memory-card>p{color:#ffdce9;font-size:14px}
+.envelope-stage{width:290px;height:230px;margin:12px auto 0;position:relative;perspective:1000px}
+.envelope{position:absolute;left:5px;bottom:8px;width:280px;height:185px;background:linear-gradient(145deg,#ff91c0,#d9276d);border-radius:5px 5px 14px 14px;box-shadow:0 18px 35px rgba(0,0,0,.48);z-index:5}
+.envelope:before,.envelope:after{content:"";position:absolute;inset:0;pointer-events:none}
+.envelope:before{background:linear-gradient(32deg,transparent 49%,rgba(110,0,45,.3) 50%,transparent 51%)}
+.envelope:after{background:linear-gradient(148deg,transparent 49%,rgba(110,0,45,.25) 50%,transparent 51%)}
+.envelope-flap{position:absolute;left:0;top:0;width:0;height:0;border-left:140px solid transparent;border-right:140px solid transparent;border-top:108px solid #ffb3d4;transform-origin:top center;transition:transform 1s cubic-bezier(.68,-.55,.27,1.25);z-index:10;filter:drop-shadow(0 4px 3px rgba(0,0,0,.2))}
+.envelope-letter{position:absolute;left:22px;bottom:12px;width:236px;height:160px;background:linear-gradient(#fffdf8,#fff0f7);border-radius:5px;box-shadow:0 5px 15px rgba(0,0,0,.25);z-index:2;transition:transform 1s cubic-bezier(.2,.8,.2,1);padding:14px;color:#9d255e;font-weight:bold}
+.envelope-letter div{font-size:32px;margin-top:22px}
+.envelope-seal{position:absolute;left:50%;top:74px;transform:translateX(-50%);width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 35% 30%,#ff79ad,#b6004c);font-size:24px;z-index:12;box-shadow:0 5px 15px rgba(80,0,30,.45);transition:.6s}
+.memory-photo{position:absolute;left:30px;bottom:15px;width:220px;height:270px;padding:8px;background:#fff;box-shadow:0 10px 35px rgba(0,0,0,.5);transform:translateY(0) rotate(-2deg);transition:transform 1.2s cubic-bezier(.17,.67,.25,1.25),opacity .7s;opacity:0;z-index:1}
+.memory-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.memory-card.open .envelope-flap{transform:rotateX(180deg)}
+.memory-card.open .envelope-seal{opacity:0;transform:translateX(-50%) scale(.35)}
+.memory-card.open .envelope-letter{transform:translateY(-105px);z-index:7}
+.memory-card.open .memory-photo{opacity:1;transform:translateY(-155px) rotate(-3deg);z-index:15}
+.open-memory{margin-top:20px;border:0;border-radius:30px;padding:13px 25px;color:#fff;font-weight:bold;font-size:14px;background:linear-gradient(135deg,#ff4c99,#d10057);box-shadow:0 10px 28px rgba(255,40,130,.38);cursor:pointer}
+.memory-quote{display:none;margin:32px auto 0;max-width:420px;color:#ffe0ed;line-height:2;font-size:15px}
+.memory-card.open .memory-quote{display:block;animation:memoryQuote .8s ease}
+.memories-ending{max-width:700px;margin:75px auto 0;padding:34px 24px;border:1px solid rgba(255,160,210,.2);border-radius:30px;background:rgba(255,255,255,.06);color:#ffe2ee;line-height:2;font-size:15px}
+.memories-ending h2{color:#ff94c8}
+@keyframes memoryQuote{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:700px){.memories-grid{grid-template-columns:1fr;gap:65px}.memories-page h1{font-size:32px}.envelope-stage{transform:scale(.9);margin-bottom:-12px}}
+
+
+/* ===== MEMORIES SECOND PAGE NAVIGATION — ADDED ONLY ===== */
+.memories-page{display:none;min-height:100vh;box-sizing:border-box}
+body.memories-page-active .memories-page{display:block}
+body.memories-page-active .container,
+body.memories-page-active .music-btn{display:none !important}
+.memory-page-back,.memory-page-next{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:28px 8px 0;padding:13px 24px;border:0;border-radius:30px;color:#fff;font-weight:700;font-size:14px;cursor:pointer;text-decoration:none;box-shadow:0 10px 28px rgba(255,40,130,.30);transition:transform .25s ease,box-shadow .25s ease}
+.memory-page-back{background:linear-gradient(135deg,#6d174d,#b22a72)}
+.memory-page-next{background:linear-gradient(135deg,#ff4c99,#d10057)}
+.memory-page-back:hover,.memory-page-next:hover{transform:translateY(-2px) scale(1.03);box-shadow:0 14px 34px rgba(255,40,130,.40)}
+.memories-page-nav{position:relative;z-index:20;margin-top:38px}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================
+     INTRO
+========================= -->
+
+<div id="intro">
+
+    <div class="intro-gift">
+        🎁
+    </div>
+
+    <h1>
+        A Little Birthday Surprise
+        For Madam Ji ❤️
+    </h1>
+
+    <p>
+        Popy, this little website contains
+        something from my heart...
+    </p>
+
+    <button
+        class="start-btn"
+        onclick="startSurprise()">
+
+        Open My Surprise 💖
+
+    </button>
+
+</div>
+
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<div class="container">
+
+
+    <div class="badge">
+
+        ✨ Made With Love For Madam Ji ✨
+
+    </div>
+
+
+    <h1 class="main-title">
+
+        Happy Birthday
+
+        <span class="name">
+            Popy
+        </span>
+
+        🎂❤️
+
+    </h1>
+
+
+
+    <!-- PHOTO -->
+
+    <div class="photo-wrap">
+
+        <img
+            src="popy.jpg"
+            class="photo"
+            alt="Madam Ji">
+
+    </div>
+
+
+
+    <!-- FIRST MESSAGE -->
+
+    <div class="card">
+
+        <p>
+
+            আজকের দিনটা শুধু তোমার জন্মদিন নয়...
+
+            <br><br>
+
+            আমার কাছে আজকের দিনটা সেই বিশেষ দিন,
+            যেদিন পৃথিবী একজন অসাধারণ মানুষকে
+            পেয়েছিল।
+
+            ❤️
+
+        </p>
+
+
+        <div class="quote">
+
+            "তুমি আছো বলেই আমার পৃথিবীটা
+            একটু বেশি সুন্দর,
+            একটু বেশি রঙিন,
+            আর অনেক বেশি আপন।"
+
+        </div>
+
+    </div>
+
+
+
+    <!-- GIFT -->
+
+    <div class="gift-area">
+
+        <div
+            class="gift"
+            onclick="openGift()">
+
+            🎁
+
+        </div>
+
+        <div class="tap-text">
+
+            Madam Ji,
+            gift খুলতে এখানে চাপ দাও 💝
+
+        </div>
+
+    </div>
+
+
+
+    <!-- LETTER -->
+
+    <div
+        class="card letter"
+        id="letter">
+
+
+        <div class="letter-title">
+
+            💌 একটা চিঠি শুধু তোমার জন্য
+
+        </div>
+
+
+        <p id="typedText"></p>
+
+
+        <button
+            class="love-btn"
+            onclick="celebrate()">
+
+            তোমার জন্য আরও একটা Surprise ❤️
+
+        </button>
+
+
+    </div>
+
+
+
+    <!-- FINAL -->
+
+    <div
+        class="card final"
+        id="final">
+
+
+        <h2>
+
+            Happy Birthday,
+            My Madam Ji 👑❤️
+
+        </h2>
+
+
+        <div class="final-poem">
+
+            তুমি শুধু আমার গল্পের একটা চরিত্র নও,
+
+            <br>
+
+            তুমি আমার গল্পের
+            সবচেয়ে সুন্দর অধ্যায়। 🌸
+
+            <br><br>
+
+            তোমার হাসিতে আমার সকাল,
+
+            <br>
+
+            তোমার কথায় আমার শান্তি,
+
+            <br>
+
+            আর তোমার উপস্থিতিতে
+            আমার পৃথিবীটা পূর্ণ হয়ে যায়। ❤️
+
+            <br><br>
+
+            আমি জানি না ভবিষ্যৎ
+            আমাদের জন্য কী লিখে রেখেছে,
+
+            <br>
+
+            কিন্তু আমি চাই সেই ভবিষ্যতের
+            প্রতিটা সুন্দর মুহূর্তে
+            তুমি থাকো।
+
+            <br><br>
+
+            <i>
+
+            "হাজার মানুষের ভিড়ে,
+            আমার চোখ শুধু তোমাকেই খোঁজে।
+
+            <br>
+
+            হাজার কথার মাঝে,
+            আমার মন শুধু তোমার কথাই শোনে।"
+
+            </i>
+
+            <br><br>
+
+            তোমার হাসি যেন কখনো হারিয়ে না যায়।
+
+            <br>
+
+            তোমার স্বপ্নগুলো যেন
+            একে একে সত্যি হয়।
+
+            <br>
+
+            আর তোমার জীবনের প্রতিটা জন্মদিন
+            যেন আগেরটার থেকেও সুন্দর হয়। 🎂✨
+
+        </div>
+
+
+        <div class="signature">
+
+            তোমার,
+
+            <br>
+
+            <b>
+                Swagat ❤️
+            </b>
+
+        </div>
+
+
+    </div>
+
+
+</div>
+
+
+
+<!-- =========================
+     MUSIC
+========================= -->
+
+<audio
+    id="music"
+    loop>
+
+    <source
+        src="birthday.mp3"
+        type="audio/mpeg">
+
+</audio>
+
+
+<button
+    class="music-btn"
+    onclick="toggleMusic()">
+
+    🎵
+
+</button>
+
+
+
+<script>
+
+/* ===================================
+   START SURPRISE
+=================================== */
+
+function startSurprise() {
+
+    const intro =
+        document.getElementById("intro");
+
+    intro.style.opacity = "0";
+
+
+    setTimeout(() => {
+
+        intro.style.display = "none";
+
+    }, 1300);
+
+
+    const music =
+        document.getElementById("music");
+
+
+    music.volume = 0.55;
+
+
+    music.play().catch(() => {
+
+        console.log(
+            "Music will start after interaction."
+        );
+
+    });
+
+
+    startFloatingObjects();
+
+}
+
+
+
+/* ===================================
+   OPEN GIFT
+=================================== */
+
+function openGift() {
+
+    const gift =
+        document.querySelector(".gift");
+
+
+    gift.innerHTML = "💝";
+
+
+    gift.style.transform =
+        "scale(1.2)";
+
+
+    setTimeout(() => {
+
+        document.getElementById(
+            "letter"
+        ).style.display = "block";
+
+
+        typeLetter();
+
+
+        setTimeout(() => {
+
+            document.getElementById(
+                "letter"
+            ).scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }, 200);
+
+    }, 600);
+
+}
+
+
+
+/* ===================================
+   BIRTHDAY LETTER
+=================================== */
+
+const letterText = `
+
+পপি,
+
+প্রথমেই তোমাকে জন্মদিনের
+অনেক অনেক শুভেচ্ছা। ❤️
+
+আজ তোমার জন্মদিন,
+কিন্তু সত্যি বলতে...
+
+এই দিনটার জন্য কৃতজ্ঞ হওয়া উচিত আমার।
+
+কারণ এই পৃথিবীতে তুমি এসেছিলে বলেই
+আমি এমন একজন মানুষকে চিনতে পেরেছি,
+
+যার একটা হাসি আমার পুরো দিনটা
+বদলে দিতে পারে।
+
+Madam Ji,
+
+তুমি হয়তো জানো না,
+কিন্তু তোমার ছোট ছোট কথাগুলোও
+আমার কাছে অনেক বড় ব্যাপার।
+
+তোমার সাথে কথা বলা,
+তোমার হাসি দেখা,
+তোমার রাগ ভাঙানোর চেষ্টা করা—
+
+এসবই আমার জীবনের
+প্রিয় মুহূর্তগুলোর মধ্যে পড়ে।
+
+আমি তোমাকে শুধু ভালোবাসতে চাই না,
+
+আমি তোমাকে বুঝতে চাই।
+
+তোমাকে সম্মান করতে চাই।
+
+তোমার খারাপ সময়ে পাশে থাকতে চাই।
+
+আর তোমার ভালো সময়গুলোতে
+তোমার সাথে হাসতে চাই।
+
+তোমার জন্মদিনে আমার একটাই চাওয়া—
+
+তুমি সবসময় হাসো।
+
+তোমার স্বপ্নগুলো পূরণ হোক।
+
+তোমার জীবনে যত সুখ আসুক,
+তার মধ্যে যদি আমার জন্য
+একটু জায়গা থাকে...
+
+তাহলেই আমি নিজেকে
+ভাগ্যবান মনে করব।
+
+শুভ জন্মদিন,
+আমার Madam Ji। 🎂❤️
+
+তুমি আমার কাছে সত্যিই খুব বিশেষ।
+
+— তোমার Swagat ❤️
+
+`;
+
+
+
+let letterIndex = 0;
+
+let typingStarted = false;
+
+
+function typeLetter() {
+
+    if (typingStarted)
+        return;
+
+
+    typingStarted = true;
+
+
+    const textElement =
+        document.getElementById(
+            "typedText"
+        );
+
+
+    function type() {
+
+        if (
+            letterIndex <
+            letterText.length
+        ) {
+
+            textElement.textContent +=
+                letterText.charAt(
+                    letterIndex
+                );
+
+
+            letterIndex++;
+
+
+            setTimeout(
+                type,
+                28
+            );
+
+        }
+
+    }
+
+
+    type();
+
+}
+
+
+
+/* ===================================
+   FIREWORKS
+=================================== */
+
+function celebrate() {
+
+    document.getElementById(
+        "final"
+    ).style.display = "block";
+
+
+    const emojis = [
+        "🎆",
+        "✨",
+        "💖",
+        "🎉",
+        "❤️",
+        "🌟",
+        "💕"
+    ];
+
+
+    for (
+        let i = 0;
+        i < 60;
+        i++
+    ) {
+
+        setTimeout(() => {
+
+            const firework =
+                document.createElement(
+                    "div"
+                );
+
+
+            firework.className =
+                "firework";
+
+
+            firework.innerHTML =
+                emojis[
+                    Math.floor(
+                        Math.random() *
+                        emojis.length
+                    )
+                ];
+
+
+            firework.style.left =
+                Math.random() *
+                100 +
+                "vw";
+
+
+            firework.style.top =
+                Math.random() *
+                90 +
+                "vh";
+
+
+            document.body.appendChild(
+                firework
+            );
+
+
+            setTimeout(() => {
+
+                firework.remove();
+
+            }, 1500);
+
+
+        }, i * 70);
+
+    }
+
+
+    document.getElementById(
+        "final"
+    ).scrollIntoView({
+        behavior: "smooth"
+    });
+
+}
+
+
+
+/* ===================================
+   FLOATING HEARTS / ROSES / BALLOONS
+=================================== */
+
+function createFloating() {
+
+    const symbols = [
+
+        "❤️",
+        "💖",
+        "💕",
+        "💗",
+        "🌹",
+        "🎈",
+        "✨",
+        "🎂",
+        "💝"
+
+    ];
+
+
+    const element =
+        document.createElement(
+            "div"
+        );
+
+
+    element.className =
+        "float";
+
+
+    element.innerHTML =
+        symbols[
+            Math.floor(
+                Math.random() *
+                symbols.length
+            )
+        ];
+
+
+    element.style.left =
+        Math.random() *
+        100 +
+        "vw";
+
+
+    element.style.fontSize =
+        18 +
+        Math.random() *
+        25 +
+        "px";
+
+
+    const duration =
+        5 +
+        Math.random() *
+        5;
+
+
+    element.style.animationDuration =
+        duration +
+        "s";
+
+
+    document.body.appendChild(
+        element
+    );
+
+
+    setTimeout(() => {
+
+        element.remove();
+
+    }, duration * 1000);
+
+}
+
+
+function startFloatingObjects() {
+
+    setInterval(
+        createFloating,
+        350
+    );
+
+}
+
+
+
+/* ===================================
+   MUSIC
+=================================== */
+
+function toggleMusic() {
+
+    const music =
+        document.getElementById(
+            "music"
+        );
+
+
+    const button =
+        document.querySelector(
+            ".music-btn"
+        );
+
+
+    if (music.paused) {
+
+        music.play();
+
+        button.innerHTML =
+            "🎵";
+
+    } else {
+
+        music.pause();
+
+        button.innerHTML =
+            "🔇";
+
+    }
+
+}
+
+</script>
+
+
+<!-- ===== MADAM JI MEMORIES — ADDED ONLY ===== -->
+
+<div id="memoriesPageNext" style="text-align:center;padding:20px 10px 50px;">
+  <button class="memory-page-next" id="goMemories" onclick="showMemoriesPage()">
+    💌 Continue to Our Memories
+  </button>
+</div>
+
+<section class="memories-page" id="memories">
+
+<div class="memories-page-nav">
+  <button class="memory-page-back" id="backToBirthday" onclick="showBirthdayPage()">
+    ← Back to Birthday
+  </button>
+</div>
+
+  <div>
+    <div style="color:#ffc2df;letter-spacing:3px;font-size:13px">A LITTLE PIECE OF US ❤️</div>
+    <h1>Our Memories 💌</h1>
+    <p class="memories-intro">
+      Madam Ji, এই ছবিগুলো শুধু ছবি নয়—এগুলো আমাদের গল্পের ছোট ছোট অধ্যায়।
+      চারটি envelope খুলে আমাদের চারটি স্মৃতি দেখো। ❤️
+    </p>
+  </div>
+
+  <div class="memories-grid">
+
+    <article class="memory-card" id="memoryCard1">
+      <div class="envelope-stage">
+        <div class="envelope">
+          <div class="envelope-letter"><div>❤️</div>For My Madam Ji</div>
+          <div class="memory-photo"><img src="memory1.jpg" alt="Memory 1"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">❤️</div>
+        </div>
+      </div>
+      <h2>🌸 আমাদের প্রথম স্মৃতি</h2>
+      <p>একটা মুহূর্ত, যেটা আমার খুব প্রিয়।</p>
+      <button class="open-memory" onclick="openMemory(1)">💌 Open My Memory</button>
+      <div class="memory-quote">
+        “তোমাকে প্রথম যেদিন আমার নিজের মানুষ মনে হয়েছিল,
+        সেদিন থেকেই আমার পৃথিবীটা একটু বেশি সুন্দর হয়ে গেছে।”
+        <br><br>— আমার Madam Ji-এর জন্য, আমার সবচেয়ে প্রিয় স্মৃতি। ❤️
+      </div>
+    </article>
+
+    <article class="memory-card" id="memoryCard2">
+      <div class="envelope-stage">
+        <div class="envelope">
+          <div class="envelope-letter"><div>💖</div>Just For Popy</div>
+          <div class="memory-photo"><img src="memory2.jpg" alt="Memory 2"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">💖</div>
+        </div>
+      </div>
+      <h2>🌹 তোমার সাথে একটি মুহূর্ত</h2>
+      <p>একটা ছোট্ট মুহূর্ত, আমার কাছে অনেক বড়।</p>
+      <button class="open-memory" onclick="openMemory(2)">💌 Open My Memory</button>
+      <div class="memory-quote">
+        “ভালোবাসা আসলে বড় কোনো গল্প নয়,
+        ভালোবাসা হলো ছোট ছোট মুহূর্তে একজন মানুষকে
+        বারবার নতুন করে ভালোবেসে ফেলা।”
+        <br><br>আর তোমাকে আমি প্রতিদিন একটু একটু করে আরও বেশি ভালোবাসি। 💖
+      </div>
+    </article>
+
+    <article class="memory-card" id="memoryCard3">
+      <div class="envelope-stage">
+        <div class="envelope">
+          <div class="envelope-letter"><div>💕</div>Crazy Us</div>
+          <div class="memory-photo"><img src="memory3.jpg" alt="Memory 3"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">💕</div>
+        </div>
+      </div>
+      <h2>💕 আমাদের পাগলামি</h2>
+      <p>আমাদের হাসি, দুষ্টুমি আর পাগলামির স্মৃতি।</p>
+      <button class="open-memory" onclick="openMemory(3)">💌 Open My Memory</button>
+      <div class="memory-quote">
+        “তোমার সাথে কাটানো সময়গুলো হয়তো পৃথিবীর কাছে খুব সাধারণ,
+        কিন্তু আমার কাছে এগুলোই জীবনের সবচেয়ে দামি মুহূর্ত।”
+        <br><br>তোমার হাসির মধ্যে যে শান্তি পাই, সেটা আর কোথাও পাই না। 🥹❤️
+      </div>
+    </article>
+
+    <article class="memory-card" id="memoryCard4">
+      <div class="envelope-stage">
+        <div class="envelope">
+          <div class="envelope-letter"><div>💗</div>Forever</div>
+          <div class="memory-photo"><img src="memory4.jpg" alt="Memory 4"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">💗</div>
+        </div>
+      </div>
+      <h2>💗 আমার প্রিয় Madam Ji</h2>
+      <p>একটা স্মৃতি, যেটা আমি সারাজীবন রাখতে চাই।</p>
+      <button class="open-memory" onclick="openMemory(4)">💌 Open My Memory</button>
+      <div class="memory-quote">
+        “একদিন যদি কেউ আমাকে জিজ্ঞেস করে,
+        জীবনে সবচেয়ে সুন্দর কী পেয়েছো?
+        <br><br><strong>আমি কোনো দ্বিধা ছাড়াই বলব—তোমাকে।</strong>”
+        <br><br>কারণ তুমি আমার ভবিষ্যতের সবচেয়ে সুন্দর স্বপ্ন। ❤️
+      </div>
+    </article>
+
+  </div>
+
+  <div class="memories-ending">
+    <div style="font-size:50px">❤️</div>
+    <h2>To My Madam Ji...</h2>
+    <p>
+      এই ছবিগুলো শুধু কিছু ছবি নয়—এগুলো আমার কাছে আমাদের গল্পের ছোট ছোট অধ্যায়।
+      প্রতিটা ছবির মধ্যে লুকিয়ে আছে এমন কিছু মুহূর্ত, যেগুলো হয়তো সময়ের সাথে পুরোনো হয়ে যাবে,
+      কিন্তু আমার হৃদয়ে কখনো পুরোনো হবে না।<br><br>
+      তোমার হাসি, তোমার রাগ, তোমার অভিমান, তোমার পাগলামি—সবকিছুই আমার কাছে অসম্ভব রকমের প্রিয়।
+      কখনো কখনো মনে হয়, আমি হয়তো তোমার প্রতি একটু বেশিই obsessed…
+      কিন্তু সত্যি বলতে, তোমাকে নিয়ে একটু বেশি পাগল হওয়াটাই আমার সবচেয়ে সুন্দর অভ্যাস। ❤️<br><br>
+      আমি তোমাকে শুধু আজকের জন্য চাই না। আমি চাই তোমাকে আমার প্রতিদিনের জীবনে—
+      আমার ভালো সময়ে, খারাপ সময়ে, হাসিতে, কান্নায়, সাফল্যে, ব্যর্থতায়… সবকিছুর মাঝে।<br><br>
+      <strong>তুমি আমার কাছে শুধু একজন মানুষ নও, তুমি আমার প্রিয় অনুভূতি,
+      আমার শান্তি, আমার পাগলামি, আমার সবচেয়ে সুন্দর অভ্যাস। ❤️</strong><br><br>
+      আমি চাই সেই গল্পের প্রতিটা পাতায় তুমি থাকো।
+      আজকের এই চারটা ছবি হয়তো আমাদের চারটা স্মৃতি,
+      কিন্তু আমি চাই আমাদের সামনে আরও হাজারটা স্মৃতি তৈরি হোক।<br><br>
+      একদিন যেন আমরা পিছনে ফিরে তাকিয়ে বলতে পারি—
+      <em>“হ্যাঁ, আমরা সত্যিই একসাথে একটা সুন্দর গল্প লিখেছিলাম।”</em><br><br>
+      <strong>Forever yours,<br>Swagat ❤️</strong><br><br>
+      আমার Madam Ji, তুমি থেকো… আমার গল্পের শেষ পৃষ্ঠা পর্যন্ত। 💖
+    </p>
+  </div>
+
+<div style="text-align:center;padding:10px 10px 50px;position:relative;z-index:20;">
+  <button class="memory-page-back" id="backToBirthdayBottom" onclick="showBirthdayPage()">
+    ❤️ Back to Birthday Page
+  </button>
+</div>
+
+</section>
+
+
+<script>
+function openMemory(n){
+  const card=document.getElementById("memoryCard"+n);
+  if(card.classList.contains("open")) return;
+  card.classList.add("open");
+  const btn=card.querySelector(".open-memory");
+  btn.textContent="❤️ Memory Opened";
+  memoryHeartBurst();
+}
+function memoryHeartBurst(){
+  const icons=["❤️","💖","💕","💗","✨","🌹"];
+  for(let i=0;i<16;i++){
+    setTimeout(()=>{
+      const h=document.createElement("div");
+      h.textContent=icons[Math.floor(Math.random()*icons.length)];
+      h.style.cssText="position:fixed;left:"+(35+Math.random()*30)+"vw;top:"+(40+Math.random()*20)+"vh;font-size:"+(18+Math.random()*18)+"px;z-index:99999;pointer-events:none;transition:1.5s ease";
+      document.body.appendChild(h);
+      setTimeout(()=>{h.style.transform=`translate(${(Math.random()-.5)*260}px,${(Math.random()-.5)*260}px) scale(1.5)`;h.style.opacity="0"},30);
+      setTimeout(()=>h.remove(),1600);
+    },i*60);
+  }
+}
+</script>
+
+
+<script>
+/* ===== MEMORIES SECOND PAGE NAVIGATION — ADDED ONLY ===== */
+function showMemoriesPage(){
+  document.body.classList.add("memories-page-active");
+  window.scrollTo(0,0);
+}
+function showBirthdayPage(){
+  document.body.classList.remove("memories-page-active");
+  window.scrollTo(0,0);
+}
+</script>
+
+</body>
+</html>
